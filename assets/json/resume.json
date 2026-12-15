@@ -1,13 +1,12 @@
 {
   "basics": {
     "name": "Gloria (Pin-Hsun) Lian",
-    "label": "AI Research Scientist & Clinical Psychologist",
+    "label": "PhD Student & Clinical Psychologist",
     "image": "",
-    "email": "a24621391@gmail.com",
-    "phone": "(+886) 936-396-811",
+    "email": "phlian@uw.edu",
     "location": {
-      "city": "Taipei",
-      "countryCode": "TW"
+      "city": "Seattle",
+      "countryCode": "US"
     },
     "profiles": [
       {
@@ -24,11 +23,19 @@
   },
   "education": [
     {
+      "institution": "University of Washington",
+      "location": "Seattle, WA, U.S.",
+      "area": "Biomedical Informatics and Medical Education",
+      "studyType": "Ph.D.",
+      "startDate": "2026-09-01"
+    },
+    {
       "institution": "National Dong Hwa University",
       "location": "Hualien, Taiwan",
       "area": "Counseling and Clinical Psychology",
       "studyType": "M.S.",
-      "startDate": "2022-09-01"
+      "startDate": "2021-09-01",
+      "endDate": "2026-08-31"
     },
     {
       "institution": "National Taiwan University",
@@ -49,15 +56,24 @@
   ],
   "work": [
     {
+      "name": "University of Washington – Behavioral Research in Technology and Engineering (BRiTE) Center",
+      "position": "PhD Rotation Student",
+      "url": "https://www.brite.uw.edu/",
+      "startDate": "2026-09-01"
+    },
+    {
       "name": "National Taiwan University – Laboratory of AI in Predictive Medicine",
-      "position": "Research Scientist",
+      "position": "Senior Research Assistant",
       "startDate": "2025-07-01",
-      "summary": "Developed a self-supervised, compression-aware isotropic super-resolution framework for whole-organ expansion microscopy to enhance up to 8× axial resolution while reducing storage demands by ~1000×."},
+      "summary": "Designed and built a self-guided mental health app with an AI-guided strengths-based journaling module and a gamified peer-feedback module. Ran participatory design through surveys, interviews, and co-design workshops. Developed a self-supervised, compression-aware isotropic super-resolution framework for whole-organ expansion microscopy to enhance up to 8× axial resolution while reducing storage demands by ~1000×.",
+      "endDate": "2026-09-01"
+    },
     {
       "name": "Brainmate",
       "position": "Machine Learning Engineer (Part-time)",
       "startDate": "2025-01-01",
-      "summary": "Co-developing an AI-powered cognitive rehabilitation platform for dementia care within a multidisciplinary team. Deployed object detection models and integreated LLMs for interactive clinical implementation."
+      "summary": "Co-developed an AI-powered cognitive rehabilitation platform for dementia care within a multidisciplinary team. Deployed object detection models and integrated LLMs for interactive clinical implementation.",
+      "endDate": "2026-01-01"
     },
     {
       "name": "Taipei Veterans General Hospital, Taoyuan Branch; Wang-Fang Hospital",
@@ -96,16 +112,16 @@
       "authors": "Chuang TY*, Lian PH*, Kuo YC, Chang GH"
     },
     {
-      "name": "Self-Supervised Isotropic Resolution Enhancement and Denoising Diffusion for 3D Abnormalities Detection from Anisotropic MRI",
-      "publisher": "Computerized Medical Imaging and Graphics (Under Review)",
-      "releaseDate": "2025",
-      "authors": "Hsu KY*, Lian PH*, Chen YH, Chang GH"
+      "name": "Self-supervised isotropic reconstruction for abnormality detection in anisotropic MRI",
+      "publisher": "Computerized Medical Imaging and Graphics",
+      "releaseDate": "2026",
+      "authors": "Hsu JY*, Lian PH*, Chuang TY, Chen YH, Chang GH"
     },
     {
-    "name": "Latent-centric Isotropic Resolution Enhancement for Expansion Microscopy Imaging via Neural Compression and Self-supervised Learning",
-    "publisher": "Journal of Imaging Informatics in Medicine (In Submission)",
-    "releaseDate": "2025",
-    "authors": "Lian PH*, Chuang TY*, Liu YD, Chu LA, Chang WK, Chang SC, Kuo YC, Chang WK, Chiang AS, Chang GH"
+      "name": "Self-Supervised Isotropic Resolution Enhancement of Expansion Microscopy via Quantized Compression",
+      "publisher": "Journal of Imaging Informatics in Medicine",
+      "releaseDate": "2026",
+      "authors": "Lian PH*, Chuang TY*, Liu YD, Chu LA, Chang WK, Chang SC, Kuo YC, Chang WK, Chiang AS, Chang GH"
     }
   ],
   "teaching": [
@@ -116,6 +132,12 @@
     }
   ],
   "awards": [
+    {
+      "title": "Future Tech Award",
+      "date": "2025",
+      "awarder": "Taiwan",
+      "summary": "Awarded for the AI Cognition Assessment and Therapy Platform."
+    },
     {
       "title": "Outstanding Research and Creative Award for College Students' Research Project",
       "date": "2019",
@@ -132,10 +154,14 @@
         "Python",
         "PyTorch",
         "Computer vision",
-        "LLM implementations"
+        "LLM implementations",
+        "Docker",
+        "RESTful API development",
+        "Google Cloud",
+        "C++",
+        "R"
       ]
-    }
-    ,
+    },
     {
       "name": "Clinical Psychology",
       "level": "Master",

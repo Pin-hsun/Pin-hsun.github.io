@@ -4,11 +4,11 @@ title: Digital tool for dementia care
 description: 
 img: assets/img/projects/BM1.jpg
 importance: 2
-category: psychology
+category: Digital Mental Health
 giscus_comments: False
 ---
 
-Currently, I am engaged in the interdisciplinary team [Brainmate](https://www.dementia-ai.com) at Wanfang Hospital in Taipei as a machine learning engineer to develop an AI-powered serious game for dementia care. 
+From January 2025 to January 2026, I worked with the interdisciplinary team [Brainmate](https://www.dementia-ai.com) at Wanfang Hospital in Taipei as a machine learning engineer, developing an AI-powered serious game for dementia care.
 
 <div class="row">
     <div class="col-sm mt-3 mt-md-0">

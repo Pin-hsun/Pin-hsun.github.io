@@ -9,7 +9,7 @@ profile:
   image: prof_pic.jpg
   image_circular: false # crops the image to make it circular
   more_info: >
-    <p>contact me: a24621391@gmail.com</p>
+    <p>contact me: phlian@uw.edu</p>
     <p><a href="https://www.linkedin.com/in/pin-hsun-lian-08455225b/">LinkedIn</a></p>
 
 selected_papers: true # includes a list of papers marked as "selected={true}"
@@ -28,8 +28,10 @@ latest_posts:
 
 Hi! I am an AI engineer and clinical psychologist passionate about advancing mental healthcare through AI-driven research and applications.
 
-I am currently a research scientist at the [Laboratory of AI in Predictive Medicine](https://changlab-ntu.jimdosite.com/) at National Taiwan University (NTU). Alongside this, I serve as a AI engineer at [Brainmate](https://www.dementia-ai.com/), where I contribute to developing AI-powered rehabilitation tools that support dementia care.
+I am currently a PhD student in Biomedical Informatics and Medical Education at the University of Washington, where I am a rotation student at the [Behavioral Research in Technology and Engineering (BRiTE) Center](https://www.brite.uw.edu/).
 
-I hold a BS in psychology and MS in Medical Device & Imaging from NTU, where I conducted research on deep generative models for explainable and personalized AI. In parallel, I am pursuing a second master’s degree in Counseling & Clinical Psychology at National Dong Hwa University.
+Previously, I was a senior research assistant at the [Laboratory of AI in Predictive Medicine](https://changlab-ntu.jimdosite.com/) at National Taiwan University (NTU), and a machine learning engineer at [Brainmate](https://www.dementia-ai.com/), developing AI-powered rehabilitation tools for dementia care.
 
-Outside of work, I enjoy cooking and hosting friends around the table, I’ve also earned a culinary certification.
+I hold a BS in Psychology and an MS in Medical Device & Imaging from NTU, and an MS in Counseling & Clinical Psychology from National Dong Hwa University.
+
+Outside of work, I enjoy cooking and hosting friends around the table. I've also earned a culinary certification.
